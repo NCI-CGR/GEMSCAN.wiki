@@ -1,4 +1,4 @@
-Welcome to the GEMSCAN wiki!
+
 
 We provide workshops on running GEMSCAN, please check with us for live online workshops, or you could follow along using our workshop material.
 
