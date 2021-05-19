@@ -1,3 +1,5 @@
+Running GEMSCAN on NIH Biowulf workshop
+
 ## Prerequisites
 - A Biowulf account 
 - Basic Unix shell knowledge
