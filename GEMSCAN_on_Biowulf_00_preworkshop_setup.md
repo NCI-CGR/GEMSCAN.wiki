@@ -1,4 +1,4 @@
-### Workshop set up 
+### Pre-Workshop set up 
 
 ### Setup for workshop (please do this before the workshop)
 This workshop is intended for running the GEMSCAN small variant ensemble caller on Biowulf. Before the workshop, please obtain an account on Biowulf and familiarize yourself with the Biowulf system. The user guide [here](https://hpc.nih.gov/docs/userguide.html) should be quite helpful.  
