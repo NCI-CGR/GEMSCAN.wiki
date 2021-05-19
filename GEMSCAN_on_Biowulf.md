@@ -5,7 +5,7 @@
 - Basic Unix shell knowledge
 
 ## Schedule 
-|         | [Setup](https://github.com/NCI-CGR/GEMSCAN/wiki/GEMSCAN_on_Biowulf_00_preworkshop_setup)       | obtain access and required software for the workshop |
+|         | [Pre-workshop Setup](https://github.com/NCI-CGR/GEMSCAN/wiki/GEMSCAN_on_Biowulf_00_preworkshop_setup)       | obtain access and required software for the workshop |
 | ------- | ----------- | -----------------------------------------------------|
 | 00:00   | [Overview](https://github.com/NCI-CGR/GEMSCAN/wiki/GEMSCAN_on_Biowulf_01_-Overview)       | Overview of Snakemake and the GEMSCAN pipeline                                                   |
 | 00:15   | [Installation](https://github.com/NCI-CGR/GEMSCAN/wiki/GEMSCAN_on_Biowulf_02_Installation)       |  Installing the pipeline                                                    |
