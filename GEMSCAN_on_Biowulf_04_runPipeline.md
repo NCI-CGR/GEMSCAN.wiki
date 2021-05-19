@@ -37,7 +37,12 @@ module load snakemake
 snakemake  --profile profiles/biowulf --use-singularity --singularity-args "--bind /data/$USER,/fdb,/scratch,/lscratch" --jobs 100
 ```
 
-submit the shell script to the batch system
+Assign executable permission to your script
+```
+chmod +x run_pipeline.sh
+```
+
+Submit the shell script to the batch system
 ```
 sbatch run_pipeline.sh
 ```
