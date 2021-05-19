@@ -34,7 +34,15 @@ git clone https://github.com/NCI-CGR/GEMSCAN.git .
 ```
 Please check to see if you have the following files/directories
 ```
-config  docs  environment.yaml  LICENSE  pyproject.toml  README.md  tests  workflow
+$ ls -1
+config
+docs
+environment.yaml
+LICENSE
+pyproject.toml
+README.md
+tests
+workflow
 ```
 
 
