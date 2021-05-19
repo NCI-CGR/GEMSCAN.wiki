@@ -1,1 +1,40 @@
 Installation
+
+We would need conda, git and singularity to run this pipeline on Biowulf. git is available when you log into Biowulf. Singularity can be loaded by 
+```
+module load singularity
+```
+It is recommended that you install your own version of miniconda and then install the snakemake conda environment
+
+Download miniconda3 installer
+```
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+```
+run the installer and follow the instructions
+```
+bash Miniconda3-latest-Linux-x86_64.sh
+```
+Follow the instruction [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) to install the snakemake environment
+Activate the snakemake environment by
+```
+conda activate snakemake
+```
+
+-----
+
+Next, let's obtain the GEMSCAN pipeline from GitHub
+First create a directory for the tutorial
+```
+mkdir /data/<yourusername>//GEMSCAN_tutorial && cd /data/<yourusername>//GEMSCAN_tutorial
+
+```
+Clone the GEMSCAN repository from GitHub
+```
+git clone https://github.com/NCI-CGR/GEMSCAN.git .
+```
+Please check to see if you have the following files/directories
+```
+config  docs  environment.yaml  LICENSE  pyproject.toml  README.md  tests  workflow
+```
+
+
