@@ -1,4 +1,4 @@
-Running GEMSCAN on NIH Biowulf workshop
+# Running GEMSCAN on NIH Biowulf workshop
 
 ## Prerequisites
 - A Biowulf account 
