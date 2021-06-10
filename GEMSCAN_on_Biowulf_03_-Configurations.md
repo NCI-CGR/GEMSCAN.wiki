@@ -7,9 +7,15 @@ We need to configure the pipeline for
 - how we want the pipeline to run, such as, scatter by chromosome or run the entire genome at once
 The configuration files are located in the config folder
 ```
-ls config 
+tree config 
 ```
-You should see two files there: _config_template.yaml_ and _strelka2_glnexus.yml_
+You should see three files there:
+```
+config/
+├── config_template.yaml
+├── README
+└── strelka2_glnexus.yml
+```
 <br/>
 
 #### Data
