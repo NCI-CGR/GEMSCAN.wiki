@@ -35,61 +35,63 @@ tests/
     ├── chr3_regions.bed
     └── chr3_regions.bed.gz
 ```
-Here we are going to do small variant calling on a small region on chr3 from exome sequenced NA12878 the [HapMap](https://www.genome.gov/10001688/international-hapmap-project) project. The BAM file is located under tests/data, the region bed file is under tests/regions and the expected ensembled variant calls in VCF is provided in expected_outputs/ensemble.
+Here we are going to do small variants calling on a small region on chr3 from exome sequenced NA12878 the [HapMap](https://www.genome.gov/10001688/international-hapmap-project) project. The BAM file is located under tests/data, the region bed file is under tests/regions and the expected ensembled variant calls in VCF is provided in expected_outputs/ensemble.
 
 ---
 We need to first create the samples.txt file in the config folder to tell the pipeline where to find the BAM files, it's good practice to give the pipeline full path to these files, assuming that you are at /data/<yourusername>/GEMSCAN_tutorial/
+Please edit the samples.txt file to add the sample names and paths to bam and index file. Note that the file needs to be tab delimited and you could use editors such as emacs, vi or nano on Biowulf.
 ```
-ls -1 /data/<yourusername>/GEMSCAN_tutorial/tests/data/*.bam >config/samples.txt
-```
-Take a look to see if config/samples.txt has the desire sample(s)
-```
-cat config/samples.txt
-```
-You should see
-```
-/data/<yourUserName>/GEMSCAN_tutorial/data/NA12878_chr3_100000_1000000.bam
+sampleID	bam	index
+NA12878	/data/<yourusername>/GEMSCAN_tutorial/tests/data/NA12878_chr3_100000_1000000.bam /data/<yourusername>/GEMSCAN_tutorial/tests/data/NA12878_chr3_100000_1000000.bam.bai
 ```
 
 Because it takes a while to download and generate various indices for the reference data, we have provided the relevant files here: 
 ```
 /scratch/GEMSCAN_tutorial/hg19/
 ```
-If you are interested in using your own reference data, please read up how to do so [here](https://gemscan.readthedocs.io/en/latest/Input_and_Output.html)
+If you are interested in using your own reference data, please read up on how to do so [here](https://gemscan.readthedocs.io/en/latest/Input_and_Output.html)
 
 ---
 Next, we would like to create the config file, a template is provided for you at config/config_template.yaml
 Let's go over what the config file requires:
 ```
 $ cat config/config_template.yaml
+"config/config_template.yaml" 36L, 1153C                                                                                                                                                                                    1,1           All
 maxJobs: 100
 
 outputDir: './' #set it to current dir (./) if running on a cluster, or to a gs storage bucket if running on GCP
 
-clusterMode: # set it to 'cluster' if you are using a cluster such as SGE or slurm, or 'gcp' if you want to use google-lifesciences api
+clusterMode: 'cluster' # or 'gcp' if running on gcp
 
 useRemoteFiles: FALSE
 
-refGenome: 'path/to/ref/fasta'
-bedFile: 'path/to/bedfile'
-bedFileGZ: '/path/to/gzippedBedFile'
+refGenome: #full path to ref
+bedFile: #full path to bed
+bedFileGZ: #full path to gzipped bed
 
 runMode:
   streka2: TRUE
   haplotypeCaller: TRUE
   deepVariant: TRUE
-  harmonize: FALSE  # will only be run if all callers are used
+  harmonize: TRUE  # will only be run if all callers are used
 
 by_chrom: TRUE #if you like the workflow to be run by chromosome, FALSE if you like to to be run by sample
-threads: 8
+threads: 2
+
+#glnexus parameters
+glnexus_memGB: 16
+glnexus_strelka2_config: #full path to config/strelka2_glnexus.yml
+glnexus_gatk_config: 'gatk' # 'gatk' is optimized config or 'gatk_unfiltered'  if you have a small sample size (<1000) and you do not want any filtering
+glnexus_dv_config: 'DeepVariantWES' #other options include DeepVariantWGS, DeepVariant_unfiltered
+
 
 # DeepVariant parameters
-model_type: #PACBIO or WGS or WES
-dv_memGB: 32 #it is recommended that this memory to be set to roughly the same as the BAM file size
+model_type:  WES #or WGS if the samples are from WGS
+dv_memGB: 16 #it is recommended that this memory to be set to roughly the same as the BAM file size
 
 # Strelka2 parameters
-glnexusConfig: # set it to full/path/to/strelka2_glnexus.yml this files is included in the config directory
-exome_param: # '--exome' if it's WES, otherwise ''
+exome_param:  '--exome'
+strelka2_memGB: 16
 ```
 
 We can make a copy of the config_template.yaml as config.yaml (this is the file that the pipeline expects to see) and modify it. 
@@ -100,7 +102,7 @@ maxJobs: 100
 
 outputDir: './' #set it to current dir (./) if running on a cluster, or to a gs storage bucket if running on GCP
 
-clusterMode: 'cluster'
+clusterMode: 'cluster' # or 'gcp' if running on gcp
 
 useRemoteFiles: FALSE
 
@@ -117,14 +119,20 @@ runMode:
 by_chrom: TRUE #if you like the workflow to be run by chromosome, FALSE if you like to to be run by sample
 threads: 2
 
+#glnexus parameters
+glnexus_memGB: 16
+glnexus_strelka2_config: #full path to config/strelka2_glnexus.yml
+glnexus_gatk_config: 'gatk' # 'gatk' is optimized config or 'gatk_unfiltered'  if you have a small sample size (<1000) and you do not want any filtering
+glnexus_dv_config: 'DeepVariantWES' #other options include DeepVariantWGS, DeepVariant_unfiltered
+
+
 # DeepVariant parameters
 model_type:  WES
-dv_memGB: 8 #it is recommended that this memory to be set to roughly the same as the BAM file size
+dv_memGB: 16 #it is recommended that this memory to be set to roughly the same as the BAM file size
 
 # Strelka2 parameters
-glnexusConfig: '/data/<yourusername>/GEMSCAN_tutorial/config/strelka2_glnexus.yml'
 exome_param:  '--exome'
-strelka2_memGB: 8
+strelka2_memGB: 16
 
 ```
 
