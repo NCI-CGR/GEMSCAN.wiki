@@ -32,17 +32,28 @@ Clone the GEMSCAN repository from GitHub
 ```
 git clone https://github.com/NCI-CGR/GEMSCAN.git .
 ```
+
+Let's use the v0.1-alpha release
+```
+git checkout tags/v0.1-alpha
+```
+
+Make sure that you have checked out the intended release
+```
+git describe --tags
+```
+
 Please check to see if you have the following files/directories
 ```
-$ ls -1
-config
-docs
-environment.yaml
-LICENSE
-pyproject.toml
-README.md
-tests
-workflow
+$ tree -L 1
+.
+├── config
+├── environment.yaml
+├── LICENSE
+├── pyproject.toml
+├── README.md
+├── tests
+└── workflow
 ```
 
 
