@@ -24,7 +24,6 @@ snakemake  --profile profiles/biowulf --use-singularity --singularity-args "--bi
 
 we would create a bash script to submit it to the batch system so we can log out and still have the job running. For that purpose, we will create a shell script run_pipeline.sh
 ```
-$ cat run_pipeline.sh
 #!/bin/bash
 
 #SBATCH --time=2-00:00:00
