@@ -49,7 +49,7 @@ Because it takes a while to download and generate various indices for the refere
 ```
 /scratch/GEMSCAN_tutorial/hg19/
 ```
-If you are interested in using your own reference data, please read up on how to do so [here](https://gemscan.readthedocs.io/en/latest/Input_and_Output.html)
+Since files are removed from the /scratch folder on Biowulf from time to time, please let us know if the files are not available there. Alternatively, if you are interested in using your own reference data, please read up on how to do so [here](https://gemscan.readthedocs.io/en/latest/Input_and_Output.html)
 
 ---
 Next, we would like to create the config file, a template is provided for you at config/config_template.yaml
