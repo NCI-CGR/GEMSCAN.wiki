@@ -1,4 +1,4 @@
-![](https://gemscan.readthedocs.io/en/latest/_static/gemscan_logo.png)
+![](https://nci-cgr.github.io/GEMSCAN/gemscan_logo.png)
 
 We provide workshops on running GEMSCAN, please check with us for live online workshops, or you could follow along using our workshop material.
 
