@@ -121,7 +121,7 @@ threads: 2
 
 #glnexus parameters
 glnexus_memGB: 16
-glnexus_strelka2_config: #full path to config/strelka2_glnexus.yml
+glnexus_strelka2_config: /data/<yourusername>/GEMSCAN_tutorial/config/strelka2_glnexus.yml #full path to config/strelka2_glnexus.yml
 glnexus_gatk_config: 'gatk' # 'gatk' is optimized config or 'gatk_unfiltered'  if you have a small sample size (<1000) and you do not want any filtering
 glnexus_dv_config: 'DeepVariantWES' #other options include DeepVariantWGS, DeepVariant_unfiltered
 
@@ -135,5 +135,3 @@ exome_param:  '--exome'
 strelka2_memGB: 16
 
 ```
-
-
