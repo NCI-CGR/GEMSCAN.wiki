@@ -14,10 +14,25 @@ run the installer and follow the instructions
 ```
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
-Follow the instruction [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) to install the snakemake environment
+Follow the instruction [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) to install the snakemake environment. Briefly, install mamba
+```
+conda install -n base -c conda-forge mamba
+```
+Then install snakemake using mamba
+```
+mamba create -c conda-forge -c bioconda -n snakemake snakemake
+```
 Activate the snakemake environment by
 ```
 conda activate snakemake
+```
+If your snakemake environment is activated, you should be able to see something like this:
+```
+(snakemake) [<your username>@biowulf]
+```
+Test to make sure you can execute the snakemake command
+```
+snakemake --help
 ```
 
 -----
