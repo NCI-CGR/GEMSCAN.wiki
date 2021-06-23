@@ -25,7 +25,7 @@
   - Merge_by_variant
     - Performs bcftools merge to merge the variants from each of the 3 VCF files
   - Merge_by_sample
-    - Generates genotypes for each of the ensembled strategy and add to to the FORMAT/SAMPLE fields of the final VCF file
+    - Generates genotypes for each of the ensembled strategies and add to to the FORMAT/SAMPLE fields of the final VCF file
 
-
+![GEMSCAN workflow](https://nci-cgr.github.io/GEMSCAN/GEMSCAN_dag.png)
 
