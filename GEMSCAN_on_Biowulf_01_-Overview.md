@@ -1,11 +1,11 @@
 ## Overview
 
-* The goal is to provide more accurate small variant calling than individual callers by integrating results from three state-of-art small variant callers
-* The Germline Variant Caller V4 is implemented using Snakemake workflow management system
+* The goal is to provide more accurate small variant/indel calling than individual callers by integrating results from three state-of-art small variant/indel callers
+* The GEMSCAN is implemented using Snakemake workflow management system
 * The Snakemake is a tool to create reproducible and scalable data analyses. It's highly popular, over 5 new citations per week. 
 
-### Small Variant Callers 
-- We picked three state-of-art small variant callers that 
+### Small Variant/Indel Callers 
+- We picked three state-of-art small variant/indel callers that 
    - Widely used with known good performance
    - Supported by large organizations/companies
    - Support generation of individual gvcf files (supports N+1)
