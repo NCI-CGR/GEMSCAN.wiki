@@ -29,3 +29,8 @@
 
 ![GEMSCAN workflow](https://nci-cgr.github.io/GEMSCAN/GEMSCAN_dag.png)
 
+### Where things are
+- The GitHub repository is at: [https://github.com/NCI-CGR/GEMSCAN](https://github.com/NCI-CGR/GEMSCAN)
+- The main documentation is at: [https://nci-cgr.github.io/GEMSCAN/](https://nci-cgr.github.io/GEMSCAN/)
+- If you found a bug or have a suggestion for improvement, you can submit an issue at: [https://github.com/NCI-CGR/GEMSCAN/issues](https://github.com/NCI-CGR/GEMSCAN/issues)
+- If you have modified the pipeline and think that could be beneficial to the community, please consider forking and submitting a pull request: [https://github.com/NCI-CGR/GEMSCAN/pulls](https://github.com/NCI-CGR/GEMSCAN/pulls)
