@@ -48,9 +48,9 @@ Clone the GEMSCAN repository from GitHub
 git clone https://github.com/NCI-CGR/GEMSCAN.git .
 ```
 
-Let's use the v0.1-alpha release
+Let's use the v0.1-alpha-patch2 release
 ```
-git checkout tags/v0.1-alpha
+git checkout tags/v0.1-alpha-patch2
 ```
 
 Make sure that you have checked out the intended release
