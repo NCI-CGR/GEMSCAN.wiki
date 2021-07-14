@@ -31,7 +31,7 @@ we would create a bash script to submit it to the batch system so we can log out
 #SBATCH -e /data/<yourusername>/GEMSCAN_tutorial/workflow/snakemake.err
 
 module load singularity
-module load snakemake
+conda activate snakemake
 
 snakemake  --profile profiles/biowulf --use-singularity --singularity-args "--bind /data/$USER,/fdb,/scratch,/lscratch" --jobs 100
 ```
