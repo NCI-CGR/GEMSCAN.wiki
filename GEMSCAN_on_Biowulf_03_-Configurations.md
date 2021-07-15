@@ -22,7 +22,11 @@ config/
 
 The tutorial data is included in the repository under the tests/ directory
 ```
-tests/
+tree tests
+```
+
+```
+tests
 ├── data
 │   ├── NA12878_chr3_100000_1000000.bam
 │   └── NA12878_chr3_100000_1000000.bam.bai
@@ -33,7 +37,8 @@ tests/
 ├── README.md
 └── regions
     ├── chr3_regions.bed
-    └── chr3_regions.bed.gz
+    ├── chr3_regions.bed.gz
+    └── chr3_regions.bed.gz.tbi
 ```
 Here we are going to do small variants calling on a small region on chr3 from exome sequenced NA12878 the [HapMap](https://www.genome.gov/10001688/international-hapmap-project) project. The BAM file is located under tests/data, the region bed file is under tests/regions and the expected ensembled variant calls in VCF is provided in expected_outputs/ensemble.
 
