@@ -2,7 +2,7 @@
 
 ### Setup for workshop (please do this before the workshop)
 This workshop is intended for running the GEMSCAN small variant ensemble caller on Biowulf. Before the workshop, please obtain an account on Biowulf and familiarize yourself with the Biowulf system. The user guide [here](https://hpc.nih.gov/docs/userguide.html) should be quite helpful.  
-The batch system on Biowulf2 is Slurm so the tutorial is largely applicable to other Slurm systems as well.
+The batch system on Biowulf is Slurm so the tutorial is largely applicable to other Slurm systems as well.
 
 ### Software needed for the workshop
 We expect that you have your own computer connected to the Internet to follow along, therefore you will need to obtain a terminal program on your computer. The instruction below covers Windows, OS X and Linux. 
