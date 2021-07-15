@@ -37,7 +37,7 @@ unset __conda_setup
 
 You might want to ```source ~/.bashrc``` or log out and log back in for conda init, after that you should see this as your command line prompt
 ```
-(base) [<yourusername>@biowulf workflow]$ 
+(base) [<yourusername>@biowulf ~]$ 
 ```
 
 Follow the instruction [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) to install the snakemake environment. Briefly, install mamba
