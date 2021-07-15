@@ -32,17 +32,11 @@ we would create a bash script to submit it to the batch system so we can log out
 
 module load singularity
 
-source /data/<yourusername>/miniconda3/etc/profile.d/conda.sh
+eval "$(conda shell.bash hook)"
 conda activate snakemake
 
 snakemake  --profile profiles/biowulf --use-singularity --singularity-args "--bind /data/$USER,/fdb,/scratch,/lscratch" --jobs 100
 ```
-
-sourcing conda assumes that you have miniconda3 installed in that location. You can find out where your conda is installed by
-```
-echo $CONDA_EXE 
-```
-Or you can check your ~/.bashrc
 
 One thing to pay attention to is that if any data you use is not on the list of directories listed in the example script above, you will have to add them to --singularity-args after --bind, so that singularity will bind those folders as well.
 
