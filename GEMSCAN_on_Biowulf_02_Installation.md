@@ -40,7 +40,7 @@ snakemake --help
 Next, let's obtain the GEMSCAN pipeline from GitHub
 First create a directory for the tutorial
 ```
-mkdir /data/<yourusername>//GEMSCAN_tutorial && cd /data/<yourusername>//GEMSCAN_tutorial
+mkdir /data/<yourusername>/GEMSCAN_tutorial && cd /data/<yourusername>/GEMSCAN_tutorial
 
 ```
 Clone the GEMSCAN repository from GitHub
