@@ -17,6 +17,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
 
 After accepting the terms the default is to install it under your home directory, for Biowulf, it's better to install it under /data/<yourusername>, so set it to install it at _/data/<yourusername>/miniconda3_
 
+If you are using the bash shell (check with
 Allow conda to add the conda init scripts to your ~/.bashrc, it should look like something similar to this:
 ```
 # >>> conda initialize >>>
@@ -35,7 +36,14 @@ unset __conda_setup
 # <<< conda initialize <<<
 ```
 
-You might want to ```source ~/.bashrc``` or log out and log back in for conda init, after that you should see this as your command line prompt
+If you are using other shells, such as tcsh
+you may want to add
+```
+export PATH="/data/<yourusername>/miniconda3/bin:$PATH"
+```
+to your .cshrc
+
+You might want to ```source ~/.bashrc``` if you are using bash,  ```source ~/.cshrc``` if you are using csh or tcsh, or  ```source ~/.zshrc``` if you are using zsh  or log out and log back in for conda init, after that you should see this as your command line prompt
 ```
 (base) [<yourusername>@biowulf ~]$ 
 ```
