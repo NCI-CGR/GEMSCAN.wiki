@@ -16,6 +16,12 @@ $pwd
 /data/<yourusername>/GEMSCAN_tutorial/workflow
 ```
 
+By default, 
+SINGULARITY_CACHEDIR is set to ~/.cache and it causes issues when the size limit of home directory is small. You could set it to your current workflow directory or have a designated place for all singularity caches
+```
+export SINGULARITY_CACHEDIR=/data/<your username>/GEMSCAN_tutorial/workflow/
+```
+
 You can now issue the snakemake command to run the pipeline
 _**please don't run this on the login node**_
 ```
@@ -31,6 +37,8 @@ we would create a bash script to submit it to the batch system so we can log out
 #SBATCH -e /data/<yourusername>/GEMSCAN_tutorial/workflow/snakemake.err
 
 module load singularity
+
+export SINGULARITY_CACHEDIR=/data/<yourusername>/GEMSCAN_tutorial/workflow
 
 eval "$(conda shell.bash hook)"
 conda activate snakemake
