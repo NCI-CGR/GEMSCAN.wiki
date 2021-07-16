@@ -4,7 +4,11 @@ We would need conda, git and singularity to run this pipeline on Biowulf. git is
 ```
 module load singularity
 ```
-It is recommended that you install your own version of miniconda and then install the snakemake conda environment
+It is recommended that you install your own version of miniconda and then install the snakemake conda environment using an interactive shell
+
+```
+sinteractive
+```
 
 Download miniconda3 installer
 ```
@@ -15,7 +19,7 @@ run the installer and follow the instructions
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-After accepting the terms the default is to install it under your home directory, for Biowulf, it's better to install it under /data/<yourusername>, so set it to install it at _/data/<yourusername>/miniconda3_
+After accepting the terms the default is to install it under your home directory, for Biowulf, it's better to install it under /data/<yourusername>, so set it to install it at /data/<yourusername>/miniconda3
 
 If you are using the bash shell (check with
 Allow conda to add the conda init scripts to your ~/.bashrc, it should look like something similar to this:
