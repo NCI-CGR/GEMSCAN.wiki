@@ -39,7 +39,7 @@ unset __conda_setup
 If you are using other shells, such as tcsh
 you may want to add
 ```
-export PATH="/data/<yourusername>/miniconda3/bin:$PATH"
+source /data/<yourusername>/miniconda3/etc/profile.d/conda.sh
 ```
 to your .cshrc
 
