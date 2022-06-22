@@ -50,9 +50,9 @@ sampleID	bam	index
 NA12878	/data/<yourusername>/GEMSCAN_tutorial/tests/data/NA12878_chr3_100000_1000000.bam /data/<yourusername>/GEMSCAN_tutorial/tests/data/NA12878_chr3_100000_1000000.bam.bai
 ```
 
-Because it takes a while to download and generate various indices for the reference data, we have provided the relevant files here: 
+Because it takes a while to download and generate various indices for the reference data, we have provided the relevant files here (let us know your biowulf username and we will add you to the DCEG_bioinfo group): 
 ```
-/scratch/GEMSCAN_tutorial/hg19/
+/data/DCEG_bioinfo/data/ref/hg19/
 ```
 Since files are removed from the /scratch folder on Biowulf from time to time, please let us know if the files are not available there. Alternatively, if you are interested in using your own reference data, please read up on how to do so [here](https://nci-cgr.github.io/GEMSCAN/inputs_and_outputs.html)
 
@@ -111,7 +111,7 @@ clusterMode: 'cluster' # or 'gcp' if running on gcp
 
 useRemoteFiles: FALSE
 
-refGenome: '/scratch/GEMSCAN_tutorial/hg19/hg19_canonical_correct_chr_order.fa'
+refGenome: '/data/DCEG_bioinfo/data/ref/hg19/hg19_canonical_correct_chr_order.fa'
 bedFile: '/data/<yourusername>/GEMSCAN_tutorial/tests/regions/chr3_regions.bed'
 bedFileGZ: '/data/<yourusername>/GEMSCAN_tutorial/tests/regions/chr3_regions.bed.gz'
 
