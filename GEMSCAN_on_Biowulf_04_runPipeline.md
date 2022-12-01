@@ -25,7 +25,7 @@ export SINGULARITY_CACHEDIR=/data/<your username>/GEMSCAN_tutorial/workflow/
 You can now issue the snakemake command to run the pipeline
 _**please don't run this on the login node**_
 ```
-snakemake  --profile profiles/biowulf --use-singularity --singularity-args "--bind /data/$USER,/fdb,/scratch,/lscratch" --jobs 100
+snakemake  --profile profiles/biowulf --use-singularity --singularity-args "--bind /data/$USER,/fdb,/lscratch" --jobs 100
 ```
 
 we would create a bash script to submit it to the batch system so we can log out and still have the job running. For that purpose, we will create a shell script run_pipeline.sh
