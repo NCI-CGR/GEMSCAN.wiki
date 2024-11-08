@@ -50,11 +50,11 @@ sampleID	bam	index
 NA12878	/data/<yourusername>/GEMSCAN_tutorial/tests/data/NA12878_chr3_100000_1000000.bam /data/<yourusername>/GEMSCAN_tutorial/tests/data/NA12878_chr3_100000_1000000.bam.bai
 ```
 
-Because it takes a while to download and generate various indices for the reference data, we have provided the relevant files here (let us know your biowulf username and we will add you to the DCEG_bioinfo group): 
+Because it takes a while to download and generate various indices for the reference data, we have provided the relevant files here: 
 ```
-/data/DCEG_bioinfo/data/ref/hg19/
+/data/DCEG_shared/data/reference/hg19/
 ```
-Since files are removed from the /scratch folder on Biowulf from time to time, please let us know if the files are not available there. Alternatively, if you are interested in using your own reference data, please read up on how to do so [here](https://nci-cgr.github.io/GEMSCAN/inputs_and_outputs.html)
+Alternatively, if you are interested in using your own reference data, please read up on how to do so [here](https://nci-cgr.github.io/GEMSCAN/inputs_and_outputs.html)
 
 ---
 Next, we would like to create the config file, a template is provided for you at config/config_template.yaml
