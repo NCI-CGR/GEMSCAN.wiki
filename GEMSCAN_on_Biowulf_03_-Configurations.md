@@ -111,7 +111,7 @@ clusterMode: 'cluster' # or 'gcp' if running on gcp
 
 useRemoteFiles: FALSE
 
-refGenome: '/data/DCEG_bioinfo/data/ref/hg19/hg19_canonical_correct_chr_order.fa'
+refGenome: '/data/DCEG_shared/data/ref/hg19/hg19_canonical_correct_chr_order.fa'
 bedFile: '/data/<yourusername>/GEMSCAN_tutorial/tests/regions/chr3_regions.bed'
 bedFileGZ: '/data/<yourusername>/GEMSCAN_tutorial/tests/regions/chr3_regions.bed.gz'
 
